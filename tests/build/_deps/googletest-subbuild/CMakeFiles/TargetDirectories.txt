@@ -1,0 +1,3 @@
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

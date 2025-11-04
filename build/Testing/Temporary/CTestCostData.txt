@@ -1,0 +1,45 @@
+BufferPoolTest.getPage 13 0.000410753
+BufferPoolTest.getPageMultipleFiles 13 0.000347035
+BufferPoolTest.eviction 12 0.000314847
+BufferPoolTest.markDirty 13 0.000293301
+BufferPoolTest.flushPage 13 0.000232917
+BufferPoolTest.discardPage 4 0.000800615
+BufferPoolTest.LRU 12 0.000270531
+BefferPoolTest.flushFile 13 0.000258724
+DatabaseTest.AddDbFile 13 0.000233433
+DatabaseTest.AddDbFileTwice 13 0.000235314
+DatabaseTest.AddMultipleDbFiles 13 0.000223728
+DatabaseTest.GetNonexistentDbFile 13 0.000221055
+DatabaseTest.RemoveDbFile 13 0.000212631
+DatabaseTest.RemoveNonexistentDbFile 13 0.000213212
+DatabaseTest.MultipleOperations 13 0.000211936
+HeapPageTest.EmptyPage 35 0.000189976
+HeapPageTest.FullHeader 31 0.000129673
+HeapPageTest.CountTuples 31 0.00010216
+HeapPageTest.InsertTuple 31 0.000104253
+HeapPageTest.DeleteTuple 30 0.000124044
+HeapPageTest.GetTuple 31 0.000110454
+HeapFileTest.InsertTuple 20 0.000210012
+HeapFileTest.EmptyPage 20 0.000190567
+TupleTest.Constructor 93 3.52522e-05
+TupleTest.OffsetOf 61 5.07159e-05
+TupleTest.IndexOf 55 5.70788e-05
+TupleTest.Compatible 90 3.40454e-05
+TupleTest.Length 54 5.61859e-05
+TupleTest.Merge 43 7.2845e-05
+TupleTest.MergeConflict 53 6.18774e-05
+BTreeTest.Empty 13 0.000642026
+BTreeTest.Sorted 0 0
+BTreeTest.Random 0 0
+IndexTest.InsertFirst 113 4.06538e-05
+IndexTest.InsertLast 116 5.00934e-05
+IndexTest.InsertMiddle 98 3.28754e-05
+IndexTest.Split 50 7.08667e-05
+LeafTest.InsertFirst 25 0.00018336
+LeafTest.InsertLast 24 0.00014946
+LeafTest.InsertMiddle 24 0.000241997
+LeafTest.Update 17 0.000436841
+LeafTest.Split 20 0.000363985
+---
+BTreeTest.Sorted
+BTreeTest.Random

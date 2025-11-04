@@ -1,0 +1,39 @@
+Start testing: Oct 05 14:38 EDT
+----------------------------------------------------------
+1/15 Testing: HeapPageTest.EmptyPage
+1/15 Test: HeapPageTest.EmptyPage
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=HeapPageTest.EmptyPage" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"HeapPageTest.EmptyPage" start time: Oct 05 14:38 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = HeapPageTest.EmptyPage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from HeapPageTest
+[ RUN      ] HeapPageTest.EmptyPage
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa1/heap_test.cpp:10: Failure
+Expected equality of these values:
+  hp.begin()
+    Which is: 9
+  hp.end()
+    Which is: 6127168032
+[  FAILED  ] HeapPageTest.EmptyPage (0 ms)
+[----------] 1 test from HeapPageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] HeapPageTest.EmptyPage
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"HeapPageTest.EmptyPage" end time: Oct 05 14:38 EDT
+"HeapPageTest.EmptyPage" time elapsed: 00:00:00
+----------------------------------------------------------
+

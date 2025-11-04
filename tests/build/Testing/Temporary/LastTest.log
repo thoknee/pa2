@@ -1,0 +1,1214 @@
+Start testing: Nov 04 09:39 EST
+----------------------------------------------------------
+1/12 Testing: BTreeTest.Empty
+1/12 Test: BTreeTest.Empty
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=BTreeTest.Empty" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"BTreeTest.Empty" start time: Nov 04 09:39 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BTreeTest.Empty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BTreeTest
+[ RUN      ] BTreeTest.Empty
+[       OK ] BTreeTest.Empty (1 ms)
+[----------] 1 test from BTreeTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BTreeTest.Empty" end time: Nov 04 09:39 EST
+"BTreeTest.Empty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/12 Testing: BTreeTest.Sorted
+2/12 Test: BTreeTest.Sorted
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=BTreeTest.Sorted" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"BTreeTest.Sorted" start time: Nov 04 09:39 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BTreeTest.Sorted
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BTreeTest
+[ RUN      ] BTreeTest.Sorted
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 104
+  i
+    Which is: 0
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x82"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.21378e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 598
+  i
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "p\x2"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 2.26205e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 1092
+  i
+    Which is: 2
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "^\x4"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 3.31031e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 1586
+  i
+    Which is: 3
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "L\x6"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.35858e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 2080
+  i
+    Which is: 4
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ":\b"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 5.40685e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 2574
+  i
+    Which is: 5
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "(\n"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.45511e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 3068
+  i
+    Which is: 6
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x16\f"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 7.50338e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 3562
+  i
+    Which is: 7
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x4\xE"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 8.55164e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 4056
+  i
+    Which is: 8
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xF2\xF"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 9.59991e-311
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 4550
+  i
+    Which is: 9
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xE0\x11"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.06482e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 5044
+  i
+    Which is: 10
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xCE\x13"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.16964e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 5538
+  i
+    Which is: 11
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xBC\x15"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.27447e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 6032
+  i
+    Which is: 12
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xAA\x17"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.3793e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 6526
+  i
+    Which is: 13
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x98\x19"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.48412e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 7020
+  i
+    Which is: 14
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x86\x1B"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.58895e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 7514
+  i
+    Which is: 15
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "t\x1D"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.69378e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 8008
+  i
+    Which is: 16
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "b\x1F"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.7986e-310
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 8502
+  i
+    Which is: 17
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "P!"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.36599e-314
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 18
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x4"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 5.92879e-323
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 13
+  i
+    Which is: 19
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.66839e-313
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 20
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x17"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.5316e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 32
+  i
+    Which is: 21
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 8.70018e-313
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 22
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "*"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 2.47033e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 51
+  i
+    Which is: 23
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.2732e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 24
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "="
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 3.40905e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 70
+  i
+    Which is: 25
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.67638e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 26
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "P"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.34778e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 89
+  i
+    Which is: 27
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 2.07956e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 28
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "c"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 5.2865e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 108
+  i
+    Which is: 29
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 2.48274e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 30
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "v"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.22523e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 127
+  i
+    Which is: 31
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 2.88591e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 32
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x89"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 7.16395e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 146
+  i
+    Which is: 33
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 3.28909e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 34
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\x9C"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 8.10268e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 165
+  i
+    Which is: 35
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 3.69227e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 36
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xAF"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 9.0414e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 184
+  i
+    Which is: 37
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.09545e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 38
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xC2"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 9.98013e-322
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 203
+  i
+    Which is: 39
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.49863e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 40
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xD5"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.09189e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 222
+  i
+    Which is: 41
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 4.90181e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 42
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xE8"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.18576e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 241
+  i
+    Which is: 43
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 5.30499e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 44
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xFB"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.27963e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 260
+  i
+    Which is: 45
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 5.70817e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 46
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "\xE\x1"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.3735e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 279
+  i
+    Which is: 47
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.11135e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 48
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "!\x1"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.46737e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 298
+  i
+    Which is: 49
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.51453e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 0
+  i
+    Which is: 50
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: "4\x1"
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 1.56125e-321
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:26: Failure
+Expected equality of these values:
+  std::get<int>(t.get_field(0))
+    Which is: 317
+  i
+    Which is: 51
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:27: Failure
+Expected equality of these values:
+  std::get<std::string>(t.get_field(1))
+    Which is: ""
+  "apple"
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:28: Failure
+Expected equality of these values:
+  std::get<double>(t.get_field(2))
+    Which is: 6.91771e-312
+  1.0
+    Which is: 1
+/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/tests/pa2/btree_test.cpp:31: Failure
+Expected equality of these values:
+  i
+    Which is: 52
+  1000000
+[  FAILED  ] BTreeTest.Sorted (5870 ms)
+[----------] 1 test from BTreeTest (5870 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5870 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BTreeTest.Sorted
+
+ 1 FAILED TEST
+<end of output>
+Test time =   5.88 sec
+----------------------------------------------------------
+Test Failed.
+"BTreeTest.Sorted" end time: Nov 04 09:40 EST
+"BTreeTest.Sorted" time elapsed: 00:00:05
+----------------------------------------------------------
+
+3/12 Testing: BTreeTest.Random
+3/12 Test: BTreeTest.Random
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=BTreeTest.Random" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"BTreeTest.Random" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BTreeTest.Random
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BTreeTest
+[ RUN      ] BTreeTest.Random
+<end of output>
+Test time =   2.82 sec
+----------------------------------------------------------
+Test Failed.
+"BTreeTest.Random" end time: Nov 04 09:40 EST
+"BTreeTest.Random" time elapsed: 00:00:02
+----------------------------------------------------------
+
+4/12 Testing: IndexTest.InsertFirst
+4/12 Test: IndexTest.InsertFirst
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=IndexTest.InsertFirst" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"IndexTest.InsertFirst" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = IndexTest.InsertFirst
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IndexTest
+[ RUN      ] IndexTest.InsertFirst
+[       OK ] IndexTest.InsertFirst (0 ms)
+[----------] 1 test from IndexTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"IndexTest.InsertFirst" end time: Nov 04 09:40 EST
+"IndexTest.InsertFirst" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/12 Testing: IndexTest.InsertLast
+5/12 Test: IndexTest.InsertLast
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=IndexTest.InsertLast" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"IndexTest.InsertLast" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = IndexTest.InsertLast
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IndexTest
+[ RUN      ] IndexTest.InsertLast
+[       OK ] IndexTest.InsertLast (0 ms)
+[----------] 1 test from IndexTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"IndexTest.InsertLast" end time: Nov 04 09:40 EST
+"IndexTest.InsertLast" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/12 Testing: IndexTest.InsertMiddle
+6/12 Test: IndexTest.InsertMiddle
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=IndexTest.InsertMiddle" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"IndexTest.InsertMiddle" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = IndexTest.InsertMiddle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IndexTest
+[ RUN      ] IndexTest.InsertMiddle
+[       OK ] IndexTest.InsertMiddle (0 ms)
+[----------] 1 test from IndexTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"IndexTest.InsertMiddle" end time: Nov 04 09:40 EST
+"IndexTest.InsertMiddle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/12 Testing: IndexTest.Split
+7/12 Test: IndexTest.Split
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=IndexTest.Split" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"IndexTest.Split" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = IndexTest.Split
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IndexTest
+[ RUN      ] IndexTest.Split
+[       OK ] IndexTest.Split (0 ms)
+[----------] 1 test from IndexTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"IndexTest.Split" end time: Nov 04 09:40 EST
+"IndexTest.Split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/12 Testing: LeafTest.InsertFirst
+8/12 Test: LeafTest.InsertFirst
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=LeafTest.InsertFirst" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"LeafTest.InsertFirst" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LeafTest.InsertFirst
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LeafTest
+[ RUN      ] LeafTest.InsertFirst
+[       OK ] LeafTest.InsertFirst (0 ms)
+[----------] 1 test from LeafTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LeafTest.InsertFirst" end time: Nov 04 09:40 EST
+"LeafTest.InsertFirst" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/12 Testing: LeafTest.InsertLast
+9/12 Test: LeafTest.InsertLast
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=LeafTest.InsertLast" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"LeafTest.InsertLast" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LeafTest.InsertLast
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LeafTest
+[ RUN      ] LeafTest.InsertLast
+[       OK ] LeafTest.InsertLast (0 ms)
+[----------] 1 test from LeafTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LeafTest.InsertLast" end time: Nov 04 09:40 EST
+"LeafTest.InsertLast" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/12 Testing: LeafTest.InsertMiddle
+10/12 Test: LeafTest.InsertMiddle
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=LeafTest.InsertMiddle" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"LeafTest.InsertMiddle" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LeafTest.InsertMiddle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LeafTest
+[ RUN      ] LeafTest.InsertMiddle
+[       OK ] LeafTest.InsertMiddle (0 ms)
+[----------] 1 test from LeafTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LeafTest.InsertMiddle" end time: Nov 04 09:40 EST
+"LeafTest.InsertMiddle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/12 Testing: LeafTest.Update
+11/12 Test: LeafTest.Update
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=LeafTest.Update" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"LeafTest.Update" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LeafTest.Update
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LeafTest
+[ RUN      ] LeafTest.Update
+[       OK ] LeafTest.Update (0 ms)
+[----------] 1 test from LeafTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LeafTest.Update" end time: Nov 04 09:40 EST
+"LeafTest.Update" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/12 Testing: LeafTest.Split
+12/12 Test: LeafTest.Split
+Command: "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test" "--gtest_filter=LeafTest.Split" "--gtest_also_run_disabled_tests"
+Directory: /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build
+"LeafTest.Split" start time: Nov 04 09:40 EST
+Output:
+----------------------------------------------------------
+Running main() from /Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LeafTest.Split
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LeafTest
+[ RUN      ] LeafTest.Split
+[       OK ] LeafTest.Split (0 ms)
+[----------] 1 test from LeafTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LeafTest.Split" end time: Nov 04 09:40 EST
+"LeafTest.Split" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 09:40 EST

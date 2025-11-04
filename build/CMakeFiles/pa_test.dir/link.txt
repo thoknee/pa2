@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/pa_test.dir/tests/pa2/btree_test.cpp.o CMakeFiles/pa_test.dir/tests/pa2/index_test.cpp.o CMakeFiles/pa_test.dir/tests/pa2/leaf_test.cpp.o -o pa_test  libdb.a lib/libgtest_main.a lib/libgtest.a

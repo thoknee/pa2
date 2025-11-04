@@ -1,0 +1,5 @@
+if(EXISTS "/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test[1]_tests.cmake")
+  include("/Users/antonyponomarev/Desktop/cs660/CS660-Fall2025-pa/build/pa_test[1]_tests.cmake")
+else()
+  add_test(pa_test_NOT_BUILT pa_test_NOT_BUILT)
+endif()
