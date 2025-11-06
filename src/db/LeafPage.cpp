@@ -64,34 +64,31 @@ bool LeafPage::insertTuple(const Tuple &t) {
 int LeafPage::split(LeafPage &new_page) {
   // TODO pa2
 
-    const size_t tuple_size = td.length();
+   const size_t tuple_size = td.length();
     const size_t key_offset = td.offset_of(key_index);
 
+    uint16_t n = header->size;
 
-    size_t n = header->size;
-    // Current next_leaf
+    // Save next leaf
     size_t old_next = header->next_leaf;
 
-    size_t mid = n/2;
+    // split
+    uint16_t mid = n / 2;
 
-    // Find the middle key value to return
     int middleKey = 0;
-    std::memcpy(&middleKey, data + static_cast<size_t>(mid) * tuple_size + key_offset, sizeof(int));
+    std::memcpy(
+            &middleKey,
+            data + static_cast<size_t>(mid) * tuple_size + key_offset,
+            sizeof(int)
+    );
 
-    // inserts second half of the tuples to the new_page
+    // move tuples to new page
     for (uint16_t i = mid; i < n; ++i) {
         db::Tuple t = getTuple(i);
         new_page.insertTuple(t);
     }
 
-    // Finds the first key of the new_page
-    int next_key;
-    std::memcpy(&next_key, data + mid * tuple_size + key_offset, sizeof(int));
-
-
     header->size = mid;
-    // Sets next_leaf to the first key of new_page
-    header->next_leaf = next_key;
     new_page.header->next_leaf = old_next;
 
     return middleKey;
